@@ -3123,7 +3123,7 @@ class ChessApp {
       exerciseCounter++;
       let title = currentHeaders.Event || '';
       if (!title || title === '?' || title === '%') title = 'Ejercicio ' + exerciseCounter;
-      let theme = currentHeaders.Site || '';
+      let theme = currentHeaders.Tema || currentHeaders.Site || '';
       if (!theme || theme === '?' || theme === '%') theme = '';
       const fen = currentHeaders.FEN || '';
       let color = 'w';
